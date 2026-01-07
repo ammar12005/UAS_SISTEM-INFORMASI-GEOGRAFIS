@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peta Distribusi PMR - Kabupaten Batang</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/peta-style.css" />
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Profil Kecamatan</div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="latar-belakang.html">Latar Belakang</a></li>
+                <li><a href="peta.html">Peta</a></li>
+                <li><a href="data.html">Data</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="peta">
+        <h2>Peta Distribusi PMR Kabupaten Batang</h2>
+        
+        <!-- Wrapper untuk 2 peta -->
+        <div class="maps-wrapper">
+            
+            <!-- PETA PERTAMA: Anggota PMR -->
+            <div class="map-container">
+                <h3 class="map-title">📊 Peta PMR (2023-2024)</h3>
+                <iframe 
+                    class="map-iframe"
+                    width="100%" 
+                    height="450" 
+                    style="border:0" 
+                    loading="lazy" 
+                    allowfullscreen="" 
+                    referrerpolicy="no-referrer-when-downgrade" 
+                    src="file:///E:/qgis2web12/index.html">
+                </iframe>
+            </div>
+
+            <!-- PETA KEDUA: Pembina PMR -->
+            <div class="map-container">
+                <h3 class="map-title">👥 Peta PMR (2023-2024)</h3>
+                <iframe 
+                    class="map-iframe"
+                    width="100%" 
+                    height="450" 
+                    style="border:0" 
+                    loading="lazy" 
+                    allowfullscreen="" 
+                    referrerpolicy="no-referrer-when-downgrade" 
+                    src="file:///E:/qgis2web05/index.html">
+                </iframe>
+            </div>
+
+        </div>
+
+        <!-- Statistik Ringkas 2023 -->
+        <div class="analysis-section">
+            <h3>📈 Statistik Keanggotaan PMR Tahun 2023</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">245</div>
+                    <div class="stat-label">Total Pembina</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3.886</div>
+                    <div class="stat-label">PMR Mula (SMP)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1.619</div>
+                    <div class="stat-label">PMR Madya (SMA)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2.235</div>
+                    <div class="stat-label">PMR Wira (Alumni)</div>
+                </div>
+                <div class="stat-card stat-card-total">
+                    <div class="stat-number">7.985</div>
+                    <div class="stat-label">Total Anggota PMR</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistik Ringkas 2024 -->
+        <div class="analysis-section">
+            <h3>📊 Statistik Keanggotaan PMR Tahun 2024</h3>
+            <div class="stats-grid">
+                <div class="stat-card stat-card-2024">
+                    <div class="stat-number">200</div>
+                    <div class="stat-label">Total Pembina</div>
+                    <div class="stat-change negative">-18.4% 📉</div>
+                </div>
+                <div class="stat-card stat-card-2024">
+                    <div class="stat-number">14.961</div>
+                    <div class="stat-label">PMR Mula (SMP)</div>
+                    <div class="stat-change positive">+285% 🚀</div>
+                </div>
+                <div class="stat-card stat-card-2024">
+                    <div class="stat-number">2.273</div>
+                    <div class="stat-label">PMR Madya (SMA)</div>
+                    <div class="stat-change positive">+40.4% 📈</div>
+                </div>
+                <div class="stat-card stat-card-warning">
+                    <div class="stat-number">2.256</div>
+                    <div class="stat-label">PMR Wira (Alumni)</div>
+                    <div class="stat-change positive-small">+0.9% ⚠️</div>
+                </div>
+                <div class="stat-card stat-card-total-2024">
+                    <div class="stat-number">19.690</div>
+                    <div class="stat-label">Total Anggota PMR</div>
+                    <div class="stat-change positive">+146.6% 🎉</div>
+                </div>
+            </div>
+
+            <div class="alert-box alert-success">
+                <h4>✅ Temuan Positif</h4>
+                <p>Data tahun 2024 menunjukkan pertumbuhan EKSPLOSIF pada PMR Mula (+285% menjadi 14.961 anggota) dan peningkatan solid pada PMR Madya (+40.4%). Total anggota PMR meningkat 146.6% dari 7.985 menjadi 19.690 anggota! Namun, jumlah Pembina turun 18.4%, mengindikasikan kebutuhan mendesak untuk rekrutmen pembina baru agar rasio pembinaan tetap optimal.</p>
+            </div>
+
+            <div class="alert-box">
+                <h4>⚠️ Perhatian Khusus</h4>
+                <p>Meskipun PMR Wira masih ada (2.256 anggota), pertumbuhannya sangat minimal (+0.9%). Dengan lonjakan besar anggota Mula dan Madya, diperlukan strategi khusus untuk mentransformasi mereka menjadi kader Wira yang solid.</p>
+            </div>
+        </div>
+
+        <!-- Perbandingan Per Kecamatan -->
+        <div class="analysis-section">
+            <h3>🏆 Top 5 Kecamatan dengan Total Anggota Terbanyak (2024)</h3>
+            <div class="top-kecamatan-grid">
+                <div class="kecamatan-card gold">
+                    <div class="rank">🥇</div>
+                    <h4>Batang</h4>
+                    <div class="total">2.463 anggota</div>
+                    <div class="detail">Pembina: 32 | Mula: 1.472 | Madya: 427 | Wira: 532</div>
+                </div>
+                <div class="kecamatan-card silver">
+                    <div class="rank">🥈</div>
+                    <h4>Subah</h4>
+                    <div class="total">2.000 anggota</div>
+                    <div class="detail">Pembina: 20 | Mula: 1.179 | Madya: 441 | Wira: 360</div>
+                </div>
+                <div class="kecamatan-card bronze">
+                    <div class="rank">🥉</div>
+                    <h4>Limpung</h4>
+                    <div class="total">1.770 anggota</div>
+                    <div class="detail">Pembina: 17 | Mula: 1.229 | Madya: 226 | Wira: 298</div>
+                </div>
+                <div class="kecamatan-card">
+                    <div class="rank">4</div>
+                    <h4>Bandar</h4>
+                    <div class="total">1.660 anggota</div>
+                    <div class="detail">Pembina: 18 | Mula: 1.237 | Madya: 212 | Wira: 193</div>
+                </div>
+                <div class="kecamatan-card">
+                    <div class="rank">5</div>
+                    <h4>Warungasem</h4>
+                    <div class="total">1.461 anggota</div>
+                    <div class="detail">Pembina: 14 | Mula: 1.193 | Madya: 153 | Wira: 101</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Klasifikasi Kecamatan -->
+        <div class="keterangan-peta">
+            <section id="klasifikasi">
+                <h2>📍 Klasifikasi Kecamatan Berdasarkan Total Anggota PMR (2024)</h2>
+
+                <div class="klasifikasi-container">
+                    
+                    <div class="klasifikasi-box tinggi">
+                        <h3>🔵 Kategori Tinggi</h3>
+                        <p><strong>Total Anggota: > 1.500 Orang</strong></p>
+                        <p>Kecamatan: Batang (2.463), Subah (2.000), Limpung (1.770), Bandar (1.660)</p>
+                        <p class="description">Area dengan penetrasi program PMR terbaik, menunjukkan komitmen tinggi dalam pembinaan kepemudaan dan kepalangmerahan.</p>
+                    </div>
+
+                    <div class="klasifikasi-box menengah">
+                        <h3>🟦 Kategori Menengah</h3>
+                        <p><strong>Total Anggota: 1.000 - 1.500 Orang</strong></p>
+                        <p>Kecamatan: Warungasem (1.461), Bawang (1.446), Gringsing (1.339), Blado (1.152), Banyuputih (1.069), Tersono (1.033)</p>
+                        <p class="description">Wilayah dengan kinerja baik, memerlukan dukungan pembinaan lebih intensif untuk naik ke kategori tinggi.</p>
+                    </div>
+
+                    <div class="klasifikasi-box rendah">
+                        <h3>🟨 Kategori Rendah</h3>
+                        <p><strong>Total Anggota: < 1.000 Orang</strong></p>
+                        <p>Kecamatan: Reban (978), Pecalungan (947), Wonotunggal (911), Tulis (772), Kandeman (689)</p>
+                        <p class="description">Area prioritas untuk ekspansi program, memerlukan strategi khusus dan alokasi sumber daya tambahan.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Insight Tambahan -->
+            <div class="analysis-section">
+                <h3>💡 Insight & Rekomendasi Strategis</h3>
+                <ul class="insight-list">
+                    <li><strong>Pertumbuhan Fenomenal:</strong> Total anggota PMR naik 146.6% dalam setahun (7.985 → 19.690), menunjukkan keberhasilan luar biasa program rekrutmen di tingkat Mula.</li>
+                    <li><strong>Krisis Pembina:</strong> Jumlah pembina turun dari 245 menjadi 200 (-18.4%), sementara anggota meningkat drastis. Rasio pembina:anggota sekarang 1:98, jauh dari ideal 1:20-30.</li>
+                    <li><strong>Dominasi Mula:</strong> PMR Mula mencapai 76% dari total anggota (14.961 dari 19.690), menunjukkan penetrasi tinggi di tingkat SMP namun perlu strategi retensi ke Madya dan Wira.</li>
+                    <li><strong>Stagnasi Wira:</strong> PMR Wira hanya tumbuh 0.9%, mengindikasikan rendahnya konversi dari Madya ke Wira. Diperlukan program intensif untuk mentoring dan leadership development.</li>
+                    <li><strong>Kesenjangan Geografis:</strong> Gap antara kecamatan tertinggi (Batang: 2.463) dan terendah (Kandeman: 689) mencapai 257%, menunjukkan ketimpangan distribusi yang perlu diatasi.</li>
+                    <li><strong>Prioritas 2025:</strong> Rekrutmen MENDESAK minimal 100 pembina baru, program akselerasi Madya→Wira, dan strategi khusus untuk 5 kecamatan kategori rendah.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Peta Realisasi Penyebaran PMR di Kabupaten Batang — All Rights Reserved</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

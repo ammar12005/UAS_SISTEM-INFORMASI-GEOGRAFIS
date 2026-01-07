@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data & Analisis PMR Kabupaten Batang</title> 
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/data-style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <div class="logo">Profil Kecamatan</div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="latar-belakang.html">Latar Belakang</a></li>
+                <li><a href="peta.html">Peta</a></li>
+                <li><a href="data.html">Data</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="data-analisis">
+        
+        <!-- Hero Section -->
+        <div class="data-hero">
+            <div class="hero-icon">📊</div>
+            <h1>Data & Analisis PMR Kabupaten Batang</h1>
+            <p>Visualisasi dan Analisis Komprehensif Pembina dan Anggota Palang Merah Remaja</p>
+        </div>
+
+        <div class="data-container">
+            
+            <!-- Control Panel -->
+            <div class="control-panel">
+                
+                <!-- Year Toggle -->
+                <div class="year-toggle-group">
+                    <button class="year-toggle-btn active" onclick="switchYear(2023)" id="btn2023">
+                        2023
+                    </button>
+                    <button class="year-toggle-btn" onclick="switchYear(2024)" id="btn2024">
+                        2024
+                    </button>
+                    <button class="year-toggle-btn" onclick="showComparison()" id="btnCompare">
+                        Perbandingan
+                    </button>
+                </div>
+
+                <!-- Chart Type Buttons -->
+                <div class="chart-type-buttons">
+                    <button class="chart-type-btn purple active" onclick="changeChart('total')" data-chart="total">
+                        Per Kecamatan
+                    </button>
+                    <button class="chart-type-btn green" onclick="changeChart('kategori')" data-chart="kategori">
+                        Per Kategori
+                    </button>
+                    <button class="chart-type-btn orange" onclick="changeChart('pembina')" data-chart="pembina">
+                        Pembina vs Anggota
+                    </button>
+                    <button class="chart-type-btn red" onclick="changeChart('growth')" data-chart="growth">
+                        Tren Pertumbuhan
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Main Content Grid -->
+            <div class="data-grid">
+                
+                <!-- Chart Section (Left/Main) -->
+                <div class="chart-area">
+                    <div class="chart-wrapper">
+                        <canvas id="mainChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Stats Cards (Right Sidebar) -->
+                <div class="stats-sidebar" id="statsSidebar">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+
+            </div>
+
+            <!-- Information Sections -->
+            <div class="info-sections">
+                
+                <!-- Info Box -->
+                <div class="info-card">
+                    <h3>ℹ️ Informasi Data</h3>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="info-label">Sumber Data:</span>
+                            <span class="info-value">Badan Pusat Statistik Kabupaten Batang</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Lokasi:</span>
+                            <span class="info-value">Kabupaten Batang, Jawa Tengah</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Periode Data:</span>
+                            <span class="info-value">2023 - 2024</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Jumlah Kecamatan:</span>
+                            <span class="info-value">15 Kecamatan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analysis 2023 -->
+                <div class="analysis-card" id="analysis2023">
+                    <h3>📋 Analisis Data 2023</h3>
+                    <div class="analysis-text">
+                        <p><strong>Kecamatan Batang (110)</strong> muncul sebagai wilayah dengan kontribusi terbesar hampir di semua kategori PMR, mulai dari Pembina, Mula, Madya hingga Wira. Hal ini menunjukkan bahwa Batang merupakan pusat aktivitas PMR yang paling kuat, kemungkinan karena jumlah sekolah terbanyak, dukungan pembina yang aktif, atau program PMR yang terkoordinasi dengan baik.</p>
+                        
+                        <p><strong>Kecamatan Subah (090)</strong> juga memiliki peran dominan terutama pada kategori Madya dan Wira, menandakan bahwa tingkat SMP dan SMA di wilayah tersebut memiliki partisipasi PMR yang tinggi.</p>
+                        
+                        <p>Di sisi lain, kecamatan seperti <strong>Reban (040) dan Pecalungan (091)</strong> memiliki persentase yang sangat rendah bahkan nol dalam beberapa kategori, terutama Madya dan Wira, yang mungkin disebabkan oleh minimnya jumlah sekolah jenjang tertentu atau kurang aktifnya kegiatan PMR di sana.</p>
+                        
+                        <p>Secara keseluruhan, distribusi anggota PMR di tiap kecamatan tampak tidak merata, dengan pusat aktivitas yang terkonsentrasi di beberapa wilayah tertentu, sementara wilayah lain membutuhkan penguatan program dan pembinaan agar dapat meningkatkan partisipasi.</p>
+                    </div>
+                </div>
+
+                <!-- Analysis 2024 -->
+                <div class="analysis-card" id="analysis2024" style="display: none;">
+                    <h3>📋 Analisis Data 2024</h3>
+                    <div class="analysis-text">
+                        <p><strong>Pertumbuhan Eksplosif:</strong> Total anggota meningkat 146.6% dari 7.985 menjadi 19.690, menunjukkan keberhasilan luar biasa program ekspansi PMR di seluruh Kabupaten Batang.</p>
+                        
+                        <p><strong>Lonjakan PMR Mula:</strong> Anggota Mula melonjak 285% menjadi 14.961, menandakan penetrasi masif di tingkat SMP dan keberhasilan rekrutmen awal yang sangat efektif.</p>
+                        
+                        <p><strong>Krisis Pembina:</strong> Jumlah pembina turun 18.4% menjadi 200, menciptakan rasio 1:98 yang jauh dari ideal. Ini menjadi tantangan terbesar untuk sustainability program ke depan.</p>
+                        
+                        <p><strong>Top Performers:</strong> Batang (2.463), Subah (2.000), dan Limpung (1.770) mempertahankan posisi teratas dengan pertumbuhan solid di semua kategori PMR.</p>
+                    </div>
+                </div>
+
+                <!-- Comparison Analysis -->
+                <div class="analysis-card" id="analysisCompare" style="display: none;">
+                    <h3>📋 Analisis Komparatif 2023-2024</h3>
+                    <div class="analysis-text">
+                        <p><strong>Pertumbuhan Agregat:</strong> Total anggota naik 11.705 atau 146.6%, menunjukkan momentum pertumbuhan yang sangat kuat dalam periode 1 tahun.</p>
+                        
+                        <p><strong>Shift Demografi:</strong> Komposisi berubah drastis - Mula dari 48.7% menjadi 76%, Madya dari 20.3% menjadi 11.5%, dan Wira dari 28% menjadi 11.5%.</p>
+                        
+                        <p><strong>Regional Champions:</strong> Batang (+68%), Subah (+88%), dan Wonotunggal (+218%) menunjukkan pertumbuhan tertinggi, menjadi model best practice untuk kecamatan lain.</p>
+                        
+                        <div class="recommendation-highlight">
+                            <h4>🎯 Rekomendasi Strategis 2025:</h4>
+                            <ol>
+                                <li>Rekrutmen mendesak minimal 150 pembina baru</li>
+                                <li>Program transisi intensif Madya ke Wira</li>
+                                <li>Pemerataan program di 5 kecamatan kategori rendah</li>
+                                <li>Implementasi dashboard monitoring digital</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Top Performers -->
+            <div class="top-section">
+                <h3>🏆 Top 5 Kecamatan dengan Anggota Terbanyak</h3>
+                <div class="top-grid" id="topGrid">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Data & Analisis PMR Kabupaten Batang — All Rights Reserved
+    </footer> 
+
+    <script src="js/script.js"></script>
+    <script src="js/data-chart.js"></script>
+</body>
+</html>

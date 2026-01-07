@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latar Belakang - Profil Kecamatan</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/latar-belakang-style.css" />
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Profil Kecamatan</div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="latar-belakang.html" class="active">Latar Belakang</a></li>
+                <li><a href="peta.html">Peta</a></li>
+                <li><a href="data.html">Data</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="latar-hero">
+        <div class="latar-hero-content">
+            <div class="hero-badge">📚 Tentang Penelitian</div>
+            <h1>Latar Belakang</h1>
+            <p>Memahami Distribusi dan Perkembangan PMR di Kabupaten Batang</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section id="latar-content">
+        <div class="container">
+
+            <!-- Introduction Card -->
+            <div class="intro-card" data-aos="fade-up">
+                <div class="intro-icon">🎯</div>
+                <h2>Pentingnya Pemetaan PMR</h2>
+                <p class="intro-text">
+                    Pemetaan persebaran Palang Merah Remaja (PMR) merupakan salah satu instrumen penting dalam memahami kondisi dan dinamika pembinaan kepemudaan di tingkat daerah. Analisis spasial ini memberikan gambaran komprehensif tentang distribusi dan perkembangan PMR di seluruh kecamatan di Kabupaten Batang.
+                </p>
+            </div>
+
+            <!-- Maps Comparison -->
+            <div class="maps-section" data-aos="fade-up">
+                <h2 class="section-title">📊 Perbandingan Peta Distribusi PMR</h2>
+                <p class="section-subtitle">Visualisasi data berbasis Sistem Informasi Geografis (SIG) untuk tahun 2023 dan 2024</p>
+                
+                <div class="maps-grid">
+                    <div class="map-card">
+                        <div class="map-header">
+                            <span class="year-badge">2023</span>
+                            <h3>Distribusi PMR 2023</h3>
+                        </div>
+                        <div class="map-image-wrapper">
+                            <img 
+                                src="images/peta12.png" 
+                                alt="Peta Distribusi Anggota PMR Kabupaten Batang 2023" 
+                                class="map-image"
+                            />
+                            <div class="map-overlay">
+                                <button class="zoom-btn" onclick="openImageModal('images/peta12.png')">
+                                    🔍 Lihat Detail
+                                </button>
+                            </div>
+                        </div>
+                        <div class="map-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">7.985</span>
+                                <span class="stat-label">Total Anggota</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">245</span>
+                                <span class="stat-label">Pembina</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <div class="map-header">
+                            <span class="year-badge year-2024">2024</span>
+                            <h3>Distribusi PMR 2024</h3>
+                        </div>
+                        <div class="map-image-wrapper">
+                            <img 
+                                src="images/peta05.png" 
+                                alt="Peta Distribusi Anggota PMR Kabupaten Batang 2024" 
+                                class="map-image"
+                            />
+                            <div class="map-overlay">
+                                <button class="zoom-btn" onclick="openImageModal('images/peta05.png')">
+                                    🔍 Lihat Detail
+                                </button>
+                            </div>
+                        </div>
+                        <div class="map-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">19.690</span>
+                                <span class="stat-label">Total Anggota</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">200</span>
+                                <span class="stat-label">Pembina</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison Insight -->
+                <div class="comparison-insight">
+                    <div class="insight-icon">📈</div>
+                    <div class="insight-content">
+                        <h4>Peningkatan Signifikan</h4>
+                        <p>Perbandingan kedua peta menunjukkan pertumbuhan luar biasa sebesar <strong>+146.6%</strong> dalam periode satu tahun, dengan peningkatan dari 7.985 menjadi 19.690 anggota PMR.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Timeline -->
+            <div class="content-timeline" data-aos="fade-up">
+                <h2 class="section-title">📖 Analisis Mendalam</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content">
+                            <h3>Visualisasi Berbasis SIG</h3>
+                            <p>Gambar di atas menampilkan peta tematik berbasis Sistem Informasi Geografis (SIG) yang menggambarkan distribusi jumlah anggota PMR pada tingkat kecamatan untuk dua periode waktu, yaitu tahun 2023 dan 2024. Setiap wilayah kecamatan divisualisasikan menggunakan gradasi warna yang menunjukkan klasifikasi jumlah PMR, mulai dari kategori paling rendah hingga paling tinggi.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content">
+                            <h3>Klasifikasi Data PMR</h3>
+                            <p>Data PMR pada peta ini dikelompokkan berdasarkan tahapan perkembangan, yaitu <strong>Mula</strong> (tingkat SMP), <strong>Madya</strong> (tingkat SMA), dan <strong>Wira</strong> (alumni/dewasa), serta ditampilkan jumlah total anggota PMR di setiap kecamatan. Perbedaan warna antar kecamatan menggambarkan ketimpangan dan variasi jumlah PMR, sehingga wilayah dengan aktivitas tinggi dapat dengan mudah diidentifikasi.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content">
+                            <h3>Analisis Perubahan Temporal</h3>
+                            <p>Perbandingan antara peta tahun 2023 dan 2024 menunjukkan adanya perubahan distribusi dan peningkatan dramatis jumlah PMR di hampir semua kecamatan, yang tercermin dari perubahan kelas warna menjadi lebih gelap. Hal ini mengindikasikan keberhasilan program pembinaan dan rekrutmen PMR yang dilakukan oleh PMI Kabupaten Batang dan instansi terkait.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content">
+                            <h3>Implikasi dan Rekomendasi</h3>
+                            <p>Secara keseluruhan, visualisasi peta ini berfungsi sebagai alat analisis spasial untuk mendukung perencanaan pembinaan PMR di tingkat daerah. Informasi yang dihasilkan dapat digunakan sebagai dasar dalam penentuan prioritas program, alokasi sumber daya pembina, serta perumusan kebijakan yang berbasis wilayah agar pengembangan PMR dapat berjalan lebih merata dan berkelanjutan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Findings -->
+            <div class="key-findings" data-aos="fade-up">
+                <h2 class="section-title">💡 Temuan Utama</h2>
+                <div class="findings-grid">
+                    <div class="finding-card purple">
+                        <div class="finding-icon">🎓</div>
+                        <h3>Pertumbuhan Masif</h3>
+                        <p>PMR Mula meningkat 285% dari 3.886 menjadi 14.961 anggota, menunjukkan penetrasi program yang sangat efektif di tingkat SMP.</p>
+                    </div>
+                    <div class="finding-card green">
+                        <div class="finding-icon">📍</div>
+                        <h3>Distribusi Regional</h3>
+                        <p>Kecamatan Batang, Subah, dan Limpung konsisten sebagai wilayah dengan anggota PMR terbanyak di kedua periode.</p>
+                    </div>
+                    <div class="finding-card orange">
+                        <div class="finding-icon">⚠️</div>
+                        <h3>Tantangan Pembina</h3>
+                        <p>Rasio pembina terhadap anggota berubah dari 1:33 menjadi 1:98, memerlukan rekrutmen pembina segera.</p>
+                    </div>
+                    <div class="finding-card red">
+                        <div class="finding-icon">🎯</div>
+                        <h3>Kesenjangan Wilayah</h3>
+                        <p>Masih terdapat kesenjangan signifikan antara kecamatan dengan anggota terbanyak dan terendah yang perlu diatasi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Methodology -->
+            <div class="methodology-section" data-aos="fade-up">
+                <h2 class="section-title">🔬 Metodologi Penelitian</h2>
+                <div class="methodology-content">
+                    <div class="method-card">
+                        <div class="method-number">01</div>
+                        <h4>Sumber Data</h4>
+                        <p>Data bersumber dari Badan Pusat Statistik (BPS) Kabupaten Batang untuk tahun 2023 dan 2024, mencakup data pembina dan anggota PMR di 15 kecamatan.</p>
+                    </div>
+                    <div class="method-card">
+                        <div class="method-number">02</div>
+                        <h4>Pengolahan Data</h4>
+                        <p>Data diolah menggunakan software GIS untuk menghasilkan peta tematik dengan klasifikasi berbasis gradasi warna sesuai jumlah anggota PMR.</p>
+                    </div>
+                    <div class="method-card">
+                        <div class="method-number">03</div>
+                        <h4>Analisis Spasial</h4>
+                        <p>Dilakukan analisis perbandingan temporal dan distribusi spasial untuk mengidentifikasi pola, tren, dan kesenjangan antar wilayah.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="cta-latar" data-aos="zoom-in">
+                <h2>Jelajahi Data Lebih Lanjut</h2>
+                <p>Lihat visualisasi interaktif dan analisis lengkap data PMR Kabupaten Batang</p>
+                <div class="cta-buttons">
+                    <a href="peta.html" class="btn-cta-primary">Lihat Peta Interaktif</a>
+                    <a href="data.html" class="btn-cta-secondary">Analisis Data</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeImageModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Profil Kecamatan</h4>
+                <p>Platform analisis data PMR Kabupaten Batang</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="data.html">Data & Analisis</a></li>
+                    <li><a href="peta.html">Peta Distribusi</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Sumber Data</h4>
+                <p>Badan Pusat Statistik<br>Kabupaten Batang</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 Profil Kecamatan Kabupaten Batang — All Rights Reserved
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/latar-belakang.js"></script>
+</body>
+</html>
